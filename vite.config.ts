@@ -22,8 +22,6 @@ export default defineConfig({
         background_color: '#0e1116',
         display: 'standalone',
         orientation: 'portrait-primary',
-        start_url: '/',
-        scope: '/',
         icons: [
           {
             src: 'icons/icon-192.png',
